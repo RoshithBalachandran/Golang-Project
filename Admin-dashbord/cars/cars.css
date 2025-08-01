@@ -1,0 +1,215 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background-color: #f1f2f6;
+}
+
+.sidebar {
+  width: 250px;
+  background-color: #2f3542;
+  color: white;
+  height: 100vh;
+  padding: 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  box-sizing: border-box;
+}
+
+.sidebar h2 {
+  margin-bottom: 30px;
+  font-size: 24px;
+  text-align: center;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin: 20px 0;
+}
+
+.sidebar ul li a,
+.sidebar ul li button {
+  text-decoration: none;
+  color: #dcdde1;
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  display: block;
+  width: 90%;
+  text-align: left;
+  padding: 10px;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+.table-img {
+  width: 60px;
+  height: auto;
+  object-fit: cover;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li button:hover {
+  background-color: #57606f;
+  color: white;
+}
+
+.sidebar ul li a.active {
+  background-color: #747d8c;
+  color: #ffffff;
+}
+
+.main-content {
+  margin-left: 250px;
+  padding: 30px;
+}
+
+
+form {
+  background: white;
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+form input {
+  padding: 10px;
+  flex: 1 1 250px;
+}
+
+form button {
+  padding: 10px 20px;
+  background-color: #3742fa;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* 🟡 TABLE STYLES FOR CARS */
+.car-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.car-table th,
+.car-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  vertical-align: top;
+}
+
+.car-table th {
+  background-color: #2f3542;
+  color: white;
+}
+
+.car-table img.table-img {
+  width: 100px;
+  height: auto;
+  border-radius: 5px;
+}
+
+.car-table tr:hover {
+  background-color: #f1f2f6;
+}
+
+.car-table button {
+  padding: 6px 10px;
+  margin: 2px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background: #ffa502;
+  color: white;
+}
+
+.delete-btn {
+  background: #e84118;
+  color: white;
+}
+
+/* 🟥 REMOVE OLD GRID/CARD STYLES (OPTIONAL) */
+
+.car-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}
+
+.car-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.car-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.car-card .info {
+  padding: 15px;
+}
+
+.car-card .actions {
+  padding: 10px 15px;
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #eee;
+}
+
+#logoutBtn {
+  padding: 10px 16px;
+  border: none;
+  background-color: #e84118;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+#logoutBtn:hover {
+  background-color: #c23616;
+}
+@media (max-width: 768px) {
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+  }
+
+  .main-content {
+    margin-left: 0;
+    padding: 20px;
+  }
+
+  .car-table img.table-img {
+    width: 60px;
+  }
+
+  .car-table th,
+  .car-table td {
+    font-size: 14px;
+    padding: 8px;
+  }
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>All Bookings</title>
+  <link rel="stylesheet" href="bookings.css" />
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <h2>Admin Panel</h2>
+      <ul>
+        <li><a href="/Admin-Dashbord/dashbord/dashboard.html">Dashboard</a></li>
+        <li><a class="active" href="/Admin-dashbord/Bookings/bookings.html">Bookings</a></li>
+        <li><a href="/Admin-dashbord/todysbooking/todys.html">Todays-booking</a></li>
+        <li><a href="/Admin-Dashbord/users/users.html">Customers</a></li>
+        <li><a href="/Admin-dashbord/Staff/staff.html">Staffs</a></li>
+        <li><a href="/Admin-Dashbord/cars/cars.html">Cars</a></li>
+        <li><a href="/Admin-Dashbord/profile/profile.html">Profile</a></li>
+        <li><button id="logoutBtn" class="logout-btn">Logout</button></li>
+      </ul>
+    </aside>
+
+    <main class="main-content">
+      <h1>All Bookings</h1>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>User</th>
+              <th>User-Id</th>
+              <th>Email</th>
+              <th>Phone</th>
+              <th>Car</th>
+              <th>Vehicle No</th>
+              <th>Kilometers</th>
+              <th>Fuel</th>
+              <th>Staff Name</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="bookingTableBody">
+            <tr><td colspan="11" style="text-align:center;">Loading data...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+  <script src="bookings.js"></script>
+  <script src="../logout.js"></script>
+</body>
+</html>

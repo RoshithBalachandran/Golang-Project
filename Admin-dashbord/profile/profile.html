@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Profile</title>
+    <link rel="stylesheet" href="profile.css" />
+  </head>
+  <body>
+    <div class="container">
+      <aside class="sidebar">
+        <h2>Admin Panel</h2>
+        <ul>
+          <li>
+            <a href="/Admin-dashbord/dashbord/dashboard.html">Dashboard</a>
+          </li>
+          <li><a href="/Admin-dashbord/Bookings/bookings.html">Bookings</a></li>
+
+          <li>
+            <a href="/Admin-dashbord/todysbooking/todys.html">Todays-booking</a>
+          </li>
+          <li><a href="/Admin-Dashbord/users/users.html">Coustomers</a></li>
+          <li><a href="/Admin-dashbord/Staff/staff.html">Staffs</a></li>
+          <li><a href="/Admin-Dashbord/cars/cars.html">Cars</a></li>
+          <li>
+            <a class="active" href="/Admin-Dashbord/profile/profile.html"
+              >Profile</a
+            >
+          </li>
+          <li><button id="logoutBtn" class="logout-btn">Logout</button></li>
+        </ul>
+      </aside>
+
+      <main class="main-content">
+        <h1>Admin Profile</h1>
+        <div class="profile-card" id="profile">
+          <h2 id="adminName">Profile</h2>
+          <p><strong>ID:</strong> <span id="adminId">-</span></p>
+          <p><strong>First_Name:</strong> <span id="firstName">-</span></p>
+          <p><strong>Last_Name:</strong> <span id="lastName">-</span></p>
+          <p><strong>Email:</strong> <span id="adminEmail">-</span></p>
+          <p><strong>Phone Number:</strong> <span id="adminPhone">-</span></p>
+          <p><strong>Address:</strong> <span id="address">-</span></p>
+          <p><strong>Role:</strong> <span id="adminRole">-</span></p>
+          <p><strong>Joined:</strong> <span id="adminJoined">-</span></p>
+        </div>
+        <div class="profile-update-form">
+          <h2>Update Profile</h2>
+          <form id="updateProfileForm">
+            <input type="text" id="inputFirstName" placeholder="First Name" />
+            <input type="text" id="inputLastName" placeholder="Last Name" />
+            <input type="email" id="inputEmail" placeholder="Email" />
+            <input type="text" id="inputPhone" placeholder="Phone Number" />
+            <input type="text" id="inputAddress" placeholder="Address" />
+            <button type="submit">Update Profile</button>
+          </form>
+        </div>
+      </main>
+    </div>
+
+    <script src="profile.js"></script>
+    <script src="../logout.js"></script>
+  </body>
+</html>

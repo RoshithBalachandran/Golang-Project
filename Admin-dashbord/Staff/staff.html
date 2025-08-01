@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin - Users</title>
+    <link rel="stylesheet" href="staff.css" />
+  </head>
+  <body>
+    <div class="container">
+      <aside class="sidebar">
+        <h2>Admin Panel</h2>
+        <ul>
+          <li>
+            <a href="/Admin-dashbord/dashbord/dashboard.html">Dashboard</a>
+          </li>
+                    <li><a href="/Admin-dashbord/Bookings/bookings.html">Bookings</a></li>
+
+          <li>
+            <a href="/Admin-dashbord/todysbooking/todys.html">Todays-booking</a>
+          </li>
+          <li><a href="/Admin-Dashbord/users/users.html">Coustomers</a></li>
+          <li>
+            <a class="active" href="/Admin-dashbord/Staff/staff.html">Staffs</a>
+          </li>
+          <li><a href="/Admin-Dashbord/cars/cars.html">Cars</a></li>
+          <li><a href="/Admin-Dashbord/profile/profile.html">Profile</a></li>
+          <li><button id="logoutBtn" class="logout-btn">Logout</button></li>
+        </ul>
+      </aside>
+
+      <main class="main-content">
+        <h1>Staffs</h1>
+        <p id="errorMsg" class="error"></p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Full Name</th>
+              <th>Email</th>
+              <th>Role</th>
+              <th>Phone</th>
+              <th>Address</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="usersTableBody">
+            <tr>
+              <td colspan="6">Loading...</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2 id="formTitle">Add Staff</h2>
+        <form id="addUserForm" autocomplete="off">
+          <input type="hidden" id="userId" />
+          <div class="form-group">
+            <input
+              type="text"
+              placeholder="First Name"
+              id="firstName"
+              required
+            />
+            <input type="text" placeholder="Last Name" id="lastName" required />
+          </div>
+          <div class="form-group">
+            <input
+              type="email"
+              placeholder="Email"
+              id="userEmail"
+              required
+              autocomplete="off"
+            />
+            <input type="text" placeholder="Phone Number" id="phone" />
+          </div>
+          <div class="form-group">
+            <input type="text" placeholder="Address" id="address" />
+            <input
+              type="password"
+              placeholder="Enter New Password"
+              id="password"
+              autocomplete="new-password"
+            />
+          </div>
+          <button type="submit" id="submitBtn">Add User</button>
+          <button type="button" id="cancelEditBtn" style="display: none">
+            Back
+          </button>
+        </form>
+      </main>
+    </div>
+
+    <script src="staff.js"></script>
+
+    <script src="../logout.js"></script>
+  </body>
+</html>

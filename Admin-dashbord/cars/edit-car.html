@@ -1,0 +1,49 @@
+<!-- Admin-Dashbord/cars/edit-car.html -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edit Car</title>
+    <link rel="stylesheet" href="cars.css" />
+  </head>
+  <body>
+    <div class="main-content">
+      <div class="sidebar">
+        <h2>Admin Panel</h2>
+        <ul>
+          <li>
+            <a href="/Admin-dashbord/dashbord/dashboard.html">Dashboard</a>
+          </li>
+          <li>
+            <a href="/Admin-dashbord/dashbord/todys.html">Todays-booking</a>
+          </li>
+          <li><a href="/Admin-Dashbord/users/users.html">Users</a></li>
+          <li><a href="/Admin-dashbord/Staff/staff.html">Staff</a></li>
+          <li><a href="/Admin-Dashbord/Assigntostaff/assign.html">Staff</a></li>
+
+          <li>
+            <a class="active" href="/Admin-Dashbord/cars/cars.html">Cars</a>
+          </li>
+          <li><a href="/Admin-Dashbord/profile/profile.html">Profile</a></li>
+          <li><button id="logoutBtn" class="logout-btn">Logout</button></li>
+        </ul>
+      </div>
+      <h1>Edit Car</h1>
+      <form id="editCarForm">
+        <input type="text" id="name" placeholder="Car Name" required />
+        <input type="text" id="brand" placeholder="Brand" required />
+        <input type="text" id="fuel_type" placeholder="Fuel Type" required />
+        <textarea
+          id="description"
+          placeholder="Description"
+          required
+        ></textarea>
+        <input type="text" id="image" placeholder="Image URL" required />
+        <button type="submit">Update Car</button>
+      </form>
+    </div>
+
+    <script src="edit-car.js"></script>
+  </body>
+</html>

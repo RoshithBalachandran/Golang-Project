@@ -1,0 +1,189 @@
+/* Reset and Base */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background-color: #f1f2f6;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+}
+
+/* Sidebar */
+
+.sidebar {
+  width: 250px;
+  background-color: #2f3542;
+  color: white;
+  height: 100vh;
+  padding: 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  box-sizing: border-box;
+}
+
+.sidebar h2 {
+  margin-bottom: 30px;
+  font-size: 24px;
+  text-align: center;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin: 20px 0;
+}
+
+.sidebar ul li a,
+.sidebar ul li button {
+  text-decoration: none;
+  color: #dcdde1;
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  display: block;
+  width: 90%;
+  text-align: left;
+  padding: 10px;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+.table-img {
+  width: 60px;
+  height: auto;
+  object-fit: cover;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li button:hover {
+  background-color: #57606f;
+  color: white;
+}
+
+.sidebar ul li a.active {
+  background-color: #747d8c;
+  color: #ffffff;
+}
+/* Main Content */
+.main-content {
+  margin-left: 250px;
+  padding: 40px;
+  flex: 1;
+}
+
+.main-content h1 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #2f3542;
+}
+
+/* Profile Card */
+.profile-card {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  max-width: 600px;
+  margin-bottom: 40px;
+}
+
+
+.profile-card h2 {
+  color: #00b894;
+  margin-bottom: 15px;
+}
+
+.profile-card p {
+  font-size: 16px;
+  color: #2f3542;
+  margin: 10px 0;
+}
+
+/* Profile Update Form */
+.profile-update-form {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  max-width: 600px;
+}
+
+.profile-update-form h2 {
+  color: #2f3542;
+  margin-bottom: 20px;
+}
+
+#updateProfileForm {
+  display: flex;
+  flex-direction: column;
+}
+
+#updateProfileForm input {
+  margin-bottom: 15px;
+  padding: 12px;
+  border: 1px solid #dcdde1;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: border 0.3s;
+}
+
+#updateProfileForm input:focus {
+  border-color: #00d1b2;
+  outline: none;
+}
+
+#updateProfileForm button {
+  padding: 12px;
+  background-color: #00b894;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#updateProfileForm button:hover {
+  background-color: #019875;
+}
+
+#logoutBtn {
+  padding: 10px 16px;
+  border: none;
+  background-color: #e84118;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+#logoutBtn:hover {
+  background-color: #c23616;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+  }
+
+  .main-content {
+    margin-left: 0;
+    padding: 20px;
+  }
+
+  .profile-card,
+  .profile-update-form {
+    max-width: 100%;
+  }
+}
