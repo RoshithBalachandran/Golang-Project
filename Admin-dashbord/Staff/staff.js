@@ -130,10 +130,11 @@ document.addEventListener("DOMContentLoaded", () => {
     const payload = {
       first_name: firstName.value.trim(),
       last_name: lastName.value.trim(),
-      email: email.value.trim(),
       phone_number: phone.value.trim(),
+      email: email.value.trim(),
+      password:password.value.trim(),
       address: address.value.trim(),
-      role: 3,
+      // role: 3,
     };
 
     if (!isEditing && password.value.trim()) {
@@ -154,7 +155,8 @@ document.addEventListener("DOMContentLoaded", () => {
       }
 
       const res = await fetch(url, {
-        method,
+        method :method,
+        
         headers: {
           "Content-Type": "application/json",
           Authorization: `Bearer ${token}`,

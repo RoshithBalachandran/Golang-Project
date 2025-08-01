@@ -10,7 +10,7 @@ import (
 	"golang.org/x/crypto/bcrypt"
 )
 
-//Get All staff
+// Get All staff
 func GetStaff(c *gin.Context) {
 	var staff []models.Users
 
@@ -21,13 +21,12 @@ func GetStaff(c *gin.Context) {
 	c.JSON(http.StatusOK, gin.H{"staff": staff})
 }
 
-
-//Add new staff by admin
+// Add new staff by admin
 func AddnewStaff(c *gin.Context) {
 	var newUser models.Users
 
 	// input
-	if err := c.ShouldBindJSON(&newUser); err != nil {
+	if err := c.ShouldBindJSON(&newUser); err != nil {	
 		c.JSON(http.StatusBadRequest, gin.H{"error": "Invalid input"})
 		return
 	}
@@ -46,7 +45,7 @@ func AddnewStaff(c *gin.Context) {
 		return
 	}
 	newUser.Password = string(hashedPassword)
-	newUser.Role = constant.Staff 
+	newUser.Role = constant.Staff
 
 	// Save user to DB
 	if err := database.DB.Create(&newUser).Error; err != nil {
@@ -64,7 +63,7 @@ func AddnewStaff(c *gin.Context) {
 			"email":        newUser.Email,
 			"phone_number": newUser.PhoneNumber,
 			"address":      newUser.Address,
-			"role":         newUser.Role,
+			"role":         "3",
 		},
 	})
 }

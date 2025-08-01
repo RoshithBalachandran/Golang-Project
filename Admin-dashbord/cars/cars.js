@@ -124,6 +124,10 @@ document.addEventListener("DOMContentLoaded", function () {
           Authorization: `Bearer ${token}`,
         },
       });
+      console.log(token);
+      
+      console.log(response);
+      
 
       if (!response.ok) {
         throw new Error(`Failed to delete car. Status: ${response.status}`);

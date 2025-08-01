@@ -118,7 +118,7 @@ func DeleteCar(c *gin.Context) {
 		return
 	}
 
-	if err := database.DB.Unscoped().Delete(&car).Error; err != nil {
+	if err := database.DB.Delete(&car).Error; err != nil {
 		c.JSON(http.StatusInternalServerError, gin.H{"error": "Failed to delete car"})
 		return
 	}
